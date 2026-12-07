@@ -164,7 +164,7 @@ Cover every name on your watchlist this earnings season.
 
 Automations, AI chat, and live calls across 16,000+ companies. [Book demo](https://quartr.com/contact-sales?source=premium-adspot)
 
-![](https://a.storyblok.com/f/182663/91052/5afc0fe6d3/4x5-assets_min.webp/m/1920x0/filters:quality(100))
+![A Quartr automation set to trigger on the first published document for Waste Management](https://a.storyblok.com/f/182663/91052/5afc0fe6d3/4x5-assets_min.webp/m/1920x0/filters:quality(100))
 
 ## NextChipotleearnings date
 
@@ -258,7 +258,7 @@ Join any call in one click. The audio keeps playing while you work elsewhere in 
 
 Speaker-by-speaker, in real time. Searchable across every live and historical call.
 
-## Quartr MCP connects your AI environment to 17K+ public companies
+## Quartr MCP connects your AI environment to 18K+ public companies
 
 Pull live transcripts, filings, and slides into Claude or Codex via MCP. Combine Quartr's global IR data with any other dataset. Run agentic research and monitoring.
 
